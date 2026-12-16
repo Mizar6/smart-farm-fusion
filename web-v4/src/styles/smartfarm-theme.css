@@ -1,0 +1,78 @@
+/* ui-ux-pro-max: Organic Biophilic（地球绿 + 丰收金） */
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Fira+Sans:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --paper: #F0FDF4;
+  --paper-2: #FFFFFF;
+  --ink: #14532D;
+  --ink-2: #166534;
+  --muted: #475569;
+  --faint: #64748B;
+  --rule: #BBF7D0;
+  --rule-soft: #DCFCE7;
+  --accent: #15803D;
+  --accent-dark: #166534;
+  --accent-soft: #DCFCE7;
+  --olive: #A16207;
+
+  --indigo-50: #F0FDF4;
+  --indigo-100: #DCFCE7;
+  --indigo-300: #86EFAC;
+  --indigo-400: #4ADE80;
+  --indigo-500: #22C55E;
+  --indigo-600: #15803D;
+  --indigo-700: #166534;
+  --indigo-800: #14532D;
+
+  --bg: #F0FDF4;
+  --card: #FFFFFF;
+  --line: #BBF7D0;
+  --line-2: #86EFAC;
+  --text: #14532D;
+  --text-2: #166534;
+  --text-3: #475569;
+  --ink-bar: #052E16;
+  --ink-bar-2: #14532D;
+
+  --font: 'Fira Sans', 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', sans-serif;
+  --mono: 'Fira Code', 'Cascadia Code', Consolas, monospace;
+  --radius: 16px;
+  --radius-sm: 10px;
+}
+
+body {
+  background: var(--paper) !important;
+  color: var(--text);
+  font-family: var(--font);
+}
+
+.card { border-radius: var(--radius); }
+.btn, .input, .select, textarea.input { border-radius: var(--radius-sm); }
+.btn.primary {
+  background: linear-gradient(135deg, #16A34A, #15803D);
+  box-shadow: 0 4px 14px -4px rgba(21, 128, 61, .45);
+}
+.btn.primary:hover:not(:disabled) { filter: brightness(1.05); color: #fff; }
+.btn:focus-visible, .input:focus-visible, .tab:focus-visible, .nav-item:focus-visible {
+  outline: 2px solid #A16207;
+  outline-offset: 2px;
+}
+.topbar { background: linear-gradient(180deg, var(--ink-bar), var(--ink-bar-2)); }
+.brand-mark {
+  border-radius: 14px;
+  background: linear-gradient(135deg, #22C55E, #15803D);
+  box-shadow: 0 4px 12px -2px rgba(21, 128, 61, .55);
+}
+.nav-item.active {
+  background: linear-gradient(135deg, #16A34A, #15803D);
+  box-shadow: 0 3px 10px -2px rgba(21, 128, 61, .55);
+}
+.table th { background: #F0FDF4; color: #166534; }
+.badge.green { background: #DCFCE7; color: #15803D; }
+.badge.red { background: #FEE2E2; color: #B91C1C; }
+.badge.amber { background: #FEF3C7; color: #92400E; }
+.badge.blue { background: #DBEAFE; color: #1D4ED8; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
+}

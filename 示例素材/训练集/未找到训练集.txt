@@ -1,0 +1,15 @@
+训练集：没有找到图片数据。
+
+已经查过：
+1. 禾鉴本地项目：只有 server\data\models、server\weights 等，没有 train_project、没有 plantdiseases 图片目录。
+2. 禾鉴 GitHub 仓库：train_project 里只有 best.pt、test.jpg、test2.jpg、训练脚本和 plantdiseases.yaml，没有 1863 张训练图 / 465 张验证图。
+3. 本机 C:\Users\lucifer 下也搜索过 plantdiseases、dataset、训练集目录，没有找到。
+
+禾鉴《使用说明.txt》写的数据规模：
+- 训练图片：1863 张
+- 验证图片：465 张
+- 标注框：8329 个
+- 但打包说明明确写了“未包含训练数据集（体积大）”
+
+本目录里的 plantdiseases.yaml 是 GitHub 仓库自带的 30 类配置文件，不是图片数据。
+如果你有训练集压缩包或 Kaggle/网盘下载地址，发我，我可以继续把它解压整理到桌面上。

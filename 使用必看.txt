@@ -1,0 +1,7 @@
+源码是 Java1234_小锋老师 原创，亲测完整可用，免费分享，仅供学习交流使用。
+
+毕业设计清单：https://java1234.com/a/bysj/python/  每人免费领取一份
+
+假如需要远程调试服务：https://blog.java1234.com/blog/articles/779.html
+
+毕设辅导服务：https://java1234.com/fudao.html

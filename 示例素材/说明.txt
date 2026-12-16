@@ -1,0 +1,22 @@
+禾鉴病虫害素材（桌面整理）
+生成时间：2026-12-17
+
+一、目录说明
+图片_禾鉴         5 张：禾鉴本地 3 张（检测上传 + 结果）+ GitHub 仓库 2 张示例图
+图片_病虫害图库   106 张：来自当前病虫害项目的病虫害图片
+视频_禾鉴         6 个：禾鉴本地 test.webm + GitHub 仓库 5 个病虫害合集视频
+视频_病虫害样本   3 个：来自当前病虫害项目的虫害/叶片视频
+模型权重_禾鉴     6 个：本地 best.pt、m1793469585.pt、yolo26n.pt + 仓库训练项目 best.pt、yolo26s.pt、mpest101.pt
+模型权重_当前项目 10 个：当前项目的各作物权重和 unified_best.pt
+训练集            plantdiseases.yaml（只有配置，没有训练图片），见“未找到训练集.txt”
+
+二、来源
+禾鉴本地：C:\Users\lucifer\Desktop\病虫害叶片\禾鉴-农作物病虫害识别系统
+禾鉴 GitHub：https://github.com/Mizar6/crop-pest-recognition-system
+当前病虫害项目：C:\Users\lucifer\CodeBuddy\20261215211327\YOLO-AI-agriture
+
+三、说明
+- 禾鉴项目本地实际只有 3 张检测相关图片和 1 个 test.webm；GitHub 仓库里有 5 个“示例视频”，已下载到“视频_禾鉴”。
+- 禾鉴的 1863 张训练图 / 465 张验证图没有随项目或 GitHub 仓库提供，仓库里只有 plantdiseases.yaml 和训练脚本。本地没有找到 plantdiseases 数据集。
+- 已把仓库里的 plantdiseases.yaml 放进“训练集”，用于说明 30 类数据和目录结构；它不是图片训练集。
+- best.pt 与 m1793469585.pt 内容相同；unified_best.pt 与 best.pt 内容相同，均为 30 类 YOLO26s 权重。

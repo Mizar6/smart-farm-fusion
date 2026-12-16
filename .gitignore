@@ -1,0 +1,21 @@
+# dependencies
+node_modules/
+.venv/
+server/.venv/
+# build output
+dist/
+web-v4/dist/
+farm-3d/dist/
+# secrets (never commit)
+.env
+.env.*
+server/.env
+server/.env.*
+!.env.example
+# python
+__pycache__/
+*.pyc
+# logs / OS
+*.log
+.DS_Store
+Thumbs.db

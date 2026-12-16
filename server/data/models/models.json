@@ -1,0 +1,15 @@
+{
+  "models": [
+    {
+      "id": "default",
+      "name": "YOLO26s 病虫害检测模型（30类）",
+      "file": "best.pt",
+      "path": "data/models/best.pt",
+      "class_num": 30,
+      "size_mb": 19.5,
+      "added_at": "2026-10-31 06:06:15",
+      "note": "系统自带权重"
+    }
+  ],
+  "active": "default"
+}
